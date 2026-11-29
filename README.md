@@ -18,6 +18,11 @@ Watch how to use it in **English** or **Tamil** on the app's **Demo videos** pag
 
 Your keys, library and PDFs stay in your own browser. This site has no server that stores them.
 
+## Search features
+- **India first** (default), **Global research** or **All results**. Indian authors, institutions and journals are highlighted, based on each paper's own affiliation data.
+- **Search by:** all fields, author name, paper title, research keywords, institution / university, or DOI. Suggestions appear while you type, and common spelling variants of Indian names are tried automatically.
+- **Newest first** by default. You can also sort by oldest first, most cited or most relevant. Dates are shown only as precisely as the source gives them.
+
 ## ⚠️ Its limits, honestly
 
 - **Not a complete search.** It shows top results from a few free databases. A scientist writing a systematic review still needs Scopus, Web of Science or IEEE Xplore for full coverage.
