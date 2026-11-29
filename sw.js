@@ -18,7 +18,7 @@ self.addEventListener('activate', (e) => {
 self.addEventListener('fetch', (e) => {
   const req = e.request;
   const url = new URL(req.url);
-  if (req.method !== 'GET' || url.origin !== self.location.origin || url.pathname.startsWith(BASE + '/api/')) return;
+  if (req.method !== 'GET' || url.origin !== self.location.origin || url.pathname.startsWith(BASE + '/api/') || url.pathname.startsWith(BASE + '/videos/')) return;
 
   if (url.pathname.startsWith(BASE + '/_next/static/') || url.pathname.startsWith(BASE + '/icons/') || url.pathname.startsWith(BASE + '/ocr/')) {
     e.respondWith(

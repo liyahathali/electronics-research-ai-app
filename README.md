@@ -6,6 +6,9 @@ An AI research assistant for electronics engineers, students and researchers. Se
 
 **Developed by liyahathali.**
 
+## Demo videos
+Watch how to use it in **English** or **Tamil** on the app's **Demo videos** page (left menu).
+
 ## How to use
 1. Open the link above, or scan the QR code.
 2. Type any electronics research topic, for example *"AI applications in power electronics"*.
