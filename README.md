@@ -4,7 +4,7 @@
 
 An AI research assistant for electronics engineers, students and researchers. Search OpenAlex and Crossref together, analyse papers (including scanned PDFs) with page references, compare 2–10 papers, draft cited literature reviews, find research gaps, chat with papers, and export reports in IEEE or APA style. It works on computers and phones, and you can install it as an app.
 
-**Developed by [liyahathali](https://github.com/liyahathali).**
+**Developed by liyahathali.**
 
 ## How to use
 1. Open the link above, or scan the QR code.
