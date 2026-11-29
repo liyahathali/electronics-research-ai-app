@@ -1,12 +1,13 @@
 // Electronics Research AI — service worker (installable app + offline app shell).
 // Pages: network-first with cached fallback. Static assets: cache-first.
 // API calls and third-party research APIs are never cached here (fresh results only).
-const VERSION = 'era-v1';
+// Replaced with a unique id on every build, so each release installs a fresh worker and cache.
+const VERSION = 'era-mx1vh8ec';
 const BASE = new URL(self.registration.scope).pathname.replace(/\/$/, '');
 const SHELL = ['/', '/search/', '/papers/', '/library/', '/chat/', '/settings/', '/manifest.webmanifest', '/icons/icon-192.png'].map((p) => BASE + p);
 
 self.addEventListener('install', (e) => {
-  e.waitUntil(caches.open(VERSION).then((c) => c.addAll(SHELL).catch(() => {})).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(VERSION).then((c) => c.addAll(SHELL.map((u) => new Request(u, { cache: 'no-cache' }))).catch(() => {})).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', (e) => {
@@ -33,7 +34,8 @@ self.addEventListener('fetch', (e) => {
 
   if (req.mode === 'navigate') {
     e.respondWith(
-      fetch(req)
+      // Always ask the server for the latest page (skips the browser's 10-minute HTTP cache).
+      fetch(req, { cache: 'no-cache' })
         .then((res) => {
           const copy = res.clone();
           caches.open(VERSION).then((c) => c.put(req, copy));
