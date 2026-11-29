@@ -15,6 +15,17 @@ An AI research assistant for electronics engineers, students and researchers. Se
 
 Your keys, library and PDFs stay in your own browser. This site has no server that stores them.
 
+## ⚠️ Its limits, honestly
+
+- **Not a complete search.** It shows top results from a few free databases. A scientist writing a systematic review still needs Scopus, Web of Science or IEEE Xplore for full coverage.
+- **Mostly abstracts.** Deep analysis needs the PDF uploaded. Paid papers can't be read unless the researcher has access.
+- **The free web version needs keys.** AI writing needs the user's own AI key, and search works best with a free OpenAlex key. Without an AI key it only quotes text from the papers.
+- **AI output must be checked.** A scientist can't publish the drafts or research gaps without verifying them, and the app says so.
+- **Built for electronics.** Other fields work, but the search vocabulary and examples are tuned for electronics.
+- **No lab work.** It doesn't analyze experimental data, run simulations or check equations.
+
+More on the app's **About & limits** page.
+
 ## Feedback
 Use the **Feedback** button in the app, or open an issue in this repository.
 
