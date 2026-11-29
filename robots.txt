@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+Disallow: /settings
+
+Sitemap: https://liyahathali.github.io/electronics-research-ai-app/sitemap.xml
