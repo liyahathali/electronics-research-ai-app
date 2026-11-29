@@ -2,7 +2,7 @@
 // Pages: network-first with cached fallback. Static assets: cache-first.
 // API calls and third-party research APIs are never cached here (fresh results only).
 // Replaced with a unique id on every build, so each release installs a fresh worker and cache.
-const VERSION = 'era-mx1vh8ec';
+const VERSION = 'era-mx1votfh';
 const BASE = new URL(self.registration.scope).pathname.replace(/\/$/, '');
 const SHELL = ['/', '/search/', '/papers/', '/library/', '/chat/', '/settings/', '/manifest.webmanifest', '/icons/icon-192.png'].map((p) => BASE + p);
 
